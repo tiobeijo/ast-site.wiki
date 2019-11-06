@@ -1,3 +1,3 @@
  Como logar no site
   
- *[Digite o nome do usúario]
+ *[Digite o nome do usúario](www.google.com)
