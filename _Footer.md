@@ -1,3 +1,5 @@
  Como logar no site
   
- *[Digite o nome do usúario](www.google.com)
+ *[ Na página do Site,click em entrar](www.google.com)
+ *[ Digite o nome do usúario](www.google.com)
+ *[Digite a Senha e click em entrar](www.google.com)
