@@ -1,7 +1,6 @@
- [Criação de conteúdo]
+ [Criação de conteúdo](https://www.youtube.com/watch?v=vAQraOUNM3Q&feature=youtu.be)
    
-   * [logar](www.google.com)
-   * [Noticias](www.google.com)
-   * [Página Básica](https://www.youtube.com/watch?v=vAQraOUNM3Q&feature=youtu.be)
-   * [Novos Usuários](http://ast.docker.local/admin/people/create)
-   * [Cursos](uol.com.br)
+   * logar
+   * Noticias
+   * Página Básica
+   * Novos Usuários
