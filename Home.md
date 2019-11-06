@@ -9,5 +9,5 @@
   
   1. Clinck em entrar na página do site
   2. Digitar o nome de úsuário
-  3. Digitar a senha.![](/home/ast/Videos/videos da tarefa /Peek 2019-11-06 16-10 .como logar gif)
+  3. Digitar a senha.
   
