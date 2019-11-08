@@ -1,6 +1,6 @@
-[Como cadastrar novos usuários](www.gogle.com)
+[Como criar novos usuários](www.gogle.com)
 
-     1.  Ao Acessar a página do site em Admin menu
+     1.Ao Acessar a página do site em Admin menu
      2.logo em seguida ao menu de pessoas que é o mesmo que gerenciar contas de usuários papéis e permisões
      3.Listar e clicar em adicionar usuário
      4.Ao adicionar o site irá te mandar a outra página onde terá que preencher os campos necessários.
