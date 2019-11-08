@@ -1,4 +1,4 @@
-[Como criar novos usuários](www.gogle.com)
+![cadastrar novos usuários](/home/ast/ast-site-wiki/como_cadastrar_novos_usuarios)[Como criar novos usuários](www.gogle.com)
 
      1.Ao Acessar a página do site em Admin menu
      2.logo em seguida ao menu de pessoas que é o mesmo que gerenciar contas de usuários papéis e permisões
